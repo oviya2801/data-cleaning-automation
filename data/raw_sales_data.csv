@@ -1,0 +1,36 @@
+OrderID,CustomerName,Email,Product,Category,Quantity,UnitPrice,OrderDate,Region,Status
+1001,Alice Johnson,alice@example.com,Laptop Pro,Electronics,2,1299.99,2024-01-15,North,Completed
+1002,bob smith,BOB@EXAMPLE.COM,Wireless Mouse,Electronics,5,29.99,2024-01-16,South,completed
+1003,Alice Johnson,alice@example.com,Laptop Pro,Electronics,2,1299.99,2024-01-15,North,Completed
+1004,,carol@example.com,Office Chair,Furniture,1,349.99,2024-01-17,East,Pending
+1005,David Lee,david@,Standing Desk,Furniture,1,599.99,2024/01/18,West,PENDING
+1006,Emma Wilson,emma@example.com,USB Hub,Electronics,,19.99,2024-01-19,North,Completed
+1007,Frank Brown,frank@example.com,Monitor 4K,Electronics,1,-299.99,2024-01-20,South,Completed
+1008,Grace Kim,grace@example.com,Keyboard,Electronics,3,79.99,2024-01-21,East,Cancelled
+1009,Henry Davis,henry@example.com,Webcam HD,Electronics,2,89.99,2024-01-22,West,completed
+1010,Isabel Martinez,isabel@example.com,Desk Lamp,Furniture,4,49.99,2024-01-23,North,Completed
+1011,jack wilson,jack@example.com,Mouse Pad,Electronics,10,12.99,2024-01-24,South,Completed
+1012,Karen Brown,karen@example.com,Laptop Pro,Electronics,1,1299.99,2024-01-25,East,COMPLETED
+1013,Liam Johnson,,Phone Stand,Electronics,6,24.99,2024-01-26,West,Pending
+1014,Mia Davis,mia@example.com,Bookshelf,Furniture,1,199.99,2024-01-27,North,Cancelled
+1015,Noah Martinez,noah@example.com,Cable Organizer,Electronics,15,8.99,2024-01-28,South,Completed
+1016,Olivia Wilson,olivia@example.com,Monitor 4K,Electronics,2,299.99,2024-01-29,East,Completed
+1017,Peter Kim,peter@example.com,Ergonomic Chair,Furniture,1,449.99,2024-01-30,West,Pending
+1018,Quinn Brown,quinn@example.com,Laptop Pro,Electronics,3,1299.99,2024-01-31,North,Completed
+1019,Rachel Lee,rachel@example.com,Wireless Keyboard,Electronics,2,129.99,2024-02-01,South,completed
+1020,Sam Davis,sam@example.com,Filing Cabinet,Furniture,1,279.99,2024-02-02,East,Completed
+1021,tina wilson,tina@example.com,Headphones,Electronics,4,199.99,2024-02-03,West,Completed
+1022,Uma Johnson,uma@example.com,Desk Organizer,Furniture,3,34.99,2024-02-04,North,CANCELLED
+1023,Victor Martinez,victor@example.com,Webcam HD,Electronics,1,89.99,2024-02-05,South,Completed
+1024,Wendy Kim,wendy@example.com,USB Hub,Electronics,5,19.99,2024-02-06,East,Pending
+1025,Xander Brown,,Monitor Stand,Furniture,,79.99,2024-02-07,West,Completed
+1026,Yara Wilson,yara@example.com,Laptop Pro,Electronics,1,1299.99,2024-02-08,North,Completed
+1027,Zoe Davis,zoe@example.com,Wireless Mouse,Electronics,8,29.99,2024-02-09,South,completed
+1028,Aaron Lee,aaron@example.com,Standing Desk,Furniture,1,599.99,2024/02/10,East,Completed
+1029,Beth Martinez,beth@example.com,Keyboard,Electronics,2,79.99,2024-02-11,West,Completed
+1030,Chad Johnson,chad@example.com,Desk Lamp,Furniture,3,49.99,2024-02-12,North,Completed
+1003,Alice Johnson,alice@example.com,Laptop Pro,Electronics,2,1299.99,2024-01-15,North,Completed
+1031,Diana Kim,diana@example.com,Phone Stand,Electronics,7,24.99,2024-02-13,South,COMPLETED
+1032,Evan Brown,evan@example.com,Cable Organizer,Electronics,20,8.99,2024-02-14,East,Completed
+1033,Fiona Wilson,fiona@example.com,Bookshelf,Furniture,2,199.99,2024-02-15,West,Pending
+1034,George Davis,george@example.com,Monitor 4K,Electronics,1,299.99,2024-02-16,North,Completed

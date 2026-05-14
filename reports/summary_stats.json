@@ -1,0 +1,30 @@
+{
+  "total_orders": 34,
+  "total_revenue": 19223.79,
+  "avg_order_value": 600.74,
+  "top_category": "Electronics",
+  "top_region": "North",
+  "top_product": "Laptop Pro",
+  "completed_pct": 73.5,
+  "data_issues_before": {
+    "duplicate_rows": 1,
+    "missing_values": {
+      "CustomerName": 1,
+      "Email": 2,
+      "Quantity": 2
+    },
+    "invalid_emails": 3,
+    "status_variants": [
+      "Completed",
+      "completed",
+      "Pending",
+      "PENDING",
+      "Cancelled",
+      "COMPLETED",
+      "CANCELLED"
+    ],
+    "negative_prices": 1,
+    "inconsistent_dates": 2,
+    "missing_quantity": 2
+  }
+}

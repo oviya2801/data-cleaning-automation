@@ -1,0 +1,31 @@
+OrderID,CustomerName,Email,Product,Category,Quantity,UnitPrice,TotalAmount,OrderDate,Region,Salesperson,Status
+1001,Alice Johnson,alice@email.com,Laptop Pro,Electronics,2,1200.00,2400.00,2024-01-15,North,Mike,Completed
+1002,Bob Smith,bob@email.com,Wireless Mouse,Electronics,5,25.00,125.00,2024-01-16,South,Sara,Completed
+1003,Carol White,,USB Hub,Electronics,3,40.00,120.00,2024-01-16,East,Mike,Pending
+1004,David Brown,david@email.com,Desk Chair,Furniture,1,350.00,350.00,2024/01/17,West,Tom,completed
+1005,Alice Johnson,alice@email.com,Laptop Pro,Electronics,2,1200.00,2400.00,2024-01-15,North,Mike,Completed
+1006,,eve@email.com,Monitor 4K,Electronics,1,600.00,600.00,2024-01-18,North,Sara,Completed
+1007,Frank Lee,frank@email.com,Standing Desk,Furniture,,750.00,,2024-01-19,South,Tom,Pending
+1008,Grace Kim,grace@email.com,Keyboard,Electronics,10,85.00,850.00,2024-01-20,East,Mike,COMPLETED
+1009,Henry Clark,henry@email.com,Office Lamp,Furniture,3,65.00,195.00,Jan 21 2024,West,Sara,Cancelled
+1010,Iris Lee,iris@email.com,Webcam HD,Electronics,2,120.00,240.00,2024-01-22,North,Tom,Completed
+1011,Jack Morris,jack@email.com,Headphones,Electronics,4,200.00,800.00,2024-01-23,South,Mike,Completed
+1012,Karen White,karen@email.com,Bookshelf,Furniture,1,180.00,180.00,2024-01-24,East,Sara,Pending
+1013,Liam Davis,liam@email.com,Tablet Pro,Electronics,2,500.00,1000.00,2024-01-25,West,Tom,Completed
+1014,Mona Green,mona@email.com,Cable Set,Electronics,15,12.00,180.00,2024-01-26,North,Mike,Completed
+1015,Nina Brown,,Ergonomic Chair,Furniture,2,420.00,840.00,2024-01-27,South,,Completed
+1016,Oscar Hall,oscar@email.com,Smart Speaker,Electronics,3,150.00,450.00,2024-01-28,East,Tom,Completed
+1017,Paul Adams,paul@email.com,Printer,Electronics,1,350.00,350.00,2024-01-29,West,Sara,Pending
+1018,Quinn Davis,quinn@email.com,Filing Cabinet,Furniture,2,280.00,560.00,2024-01-30,North,Mike,Completed
+1019,Rachel Evans,rachel@email.com,External SSD,Electronics,3,110.00,330.00,2024-01-31,South,Tom,Completed
+1020,Sam Turner,sam@email.com,Laptop Pro,Electronics,1,1200.00,1200.00,2024-02-01,East,Sara,Completed
+1021,Tina Wilson,tina@email.com,Office Chair,Furniture,3,320.00,960.00,2024-02-02,West,Mike,Completed
+1022,Uma Patel,uma@email.com,Monitor 4K,Electronics,2,600.00,1200.00,2024-02-03,North,Tom,COMPLETED
+1023,Vera Stone,vera@email.com,Keyboard,Electronics,5,85.00,425.00,2024-02-04,South,Sara,Completed
+1024,Will Foster,will@email.com,Desk Mat,Furniture,10,35.00,350.00,2024-02-05,East,Mike,Completed
+1025,Xena Craig,xena@email.com,Webcam HD,Electronics,1,120.00,120.00,2024-02-06,West,Tom,Cancelled
+1026,Yara Hill,yara@email.com,Headphones,Electronics,2,200.00,400.00,2024-02-07,North,Sara,Completed
+1027,Zoe Moore,zoe@email.com,Smart Bulb Set,Electronics,4,45.00,180.00,2024-02-08,South,Mike,Completed
+1028,Aaron Scott,aaron@email.com,Laptop Stand,Electronics,6,60.00,360.00,2024-02-09,East,Tom,Pending
+1029,Bella Young,bella@email.com,Whiteboard,Furniture,1,200.00,200.00,2024-02-10,West,Sara,Completed
+1030,Carl Hughes,carl@email.com,USB Hub,Electronics,8,40.00,320.00,2024-02-11,North,Mike,Completed

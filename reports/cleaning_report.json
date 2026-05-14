@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-05-14T12:03:29.690189",
+  "raw_audit": {
+    "label": "RAW",
+    "rows": 30,
+    "columns": 12,
+    "total_missing": 6,
+    "missing_by_col": {
+      "CustomerName": 1,
+      "Email": 2,
+      "Quantity": 1,
+      "TotalAmount": 1,
+      "Salesperson": 1
+    },
+    "duplicates": 0
+  },
+  "clean_audit": {
+    "label": "CLEANED",
+    "rows": 30,
+    "columns": 14,
+    "total_missing": 4,
+    "missing_by_col": {
+      "OrderDate": 2,
+      "DayOfWeek": 2
+    },
+    "duplicates": 0
+  },
+  "cleaning_log": {
+    "duplicates_removed": 0,
+    "bad_dates_fixed": 2,
+    "quantity_imputed": 1,
+    "total_recalculated": 1,
+    "names_filled": 1,
+    "emails_filled": 2,
+    "salesperson_filled": 1
+  }
+}
